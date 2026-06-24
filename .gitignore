@@ -1,0 +1,8 @@
+# review outputs
+review.md
+*.review.md
+# OS / editor cruft
+.DS_Store
+*.swp
+# local papers you do not want to publish
+/papers/
